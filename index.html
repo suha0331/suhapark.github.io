@@ -4,7 +4,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Suha Park — UX Designer</title>
+  <title>Suha Park — Product Designer</title>
+  <meta name="description"
+    content="Suha Park is a product designer in Los Angeles who turns complex workflows into products people can use.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
@@ -2444,6 +2446,7 @@
     .hcontact p{margin:0 0 2px;color:var(--fg-muted)}
     .hcontact a{color:var(--fg-muted);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;padding:0;border-bottom:0;gap:8px;transition:color .2s}
     .hcontact a:hover{color:var(--fg)}
+    @media(max-width:900px),(pointer:coarse){.hcontact p{margin:0 0 4px}.hcontact a{min-height:44px;padding:0}}
   
     /* ── SNAP case study media ── */
     .cs-phones{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 24px;margin:36px 0;align-items:start}
@@ -2634,7 +2637,7 @@
       <section class="hero-c c1 on" data-c="1" aria-label="Introduction">
         <div class="hw">
           <div>
-            <p class="hlab"><span>UX Designer</span><i class="hl-dot" aria-hidden="true"></i><span class="sr">, </span><span>Los Angeles</span><i class="hl-dot" aria-hidden="true"></i><span class="sr">, </span><span>Connecting the <em class="hl-serif">dots</em><i class="hl-dot hl-end" aria-hidden="true"></i></span> <span id="weather-widget"
+            <p class="hlab"><span>Product Designer</span><i class="hl-dot" aria-hidden="true"></i><span class="sr">, </span><span>Los Angeles</span><i class="hl-dot" aria-hidden="true"></i><span class="sr">, </span><span>Connecting the <em class="hl-serif">dots</em><i class="hl-dot hl-end" aria-hidden="true"></i></span> <span id="weather-widget"
                 style="display:none;align-items:center;gap:5px;opacity:0;transition:opacity 0.4s ease;">
                 <span id="weather-skeleton"
                   style="display:inline-block;width:52px;height:11px;border-radius:3px;background:var(--border);animation:weather-shimmer 1.4s infinite linear;"></span>
@@ -2724,8 +2727,8 @@
         <p class="statement">I make complicated work feel followable, for the person doing it and the business that
           depends on it.</p>
         <div class="bio">
-          <p>Suha is a UX designer with more than seven years in digital experience. She started in graphic design and
-            e-commerce, moved into a startup community platform, and went on to lead UI/UX design in mortgage
+          <p>Suha is a product designer with more than seven years in digital experience. She started in graphic design and
+            e-commerce, moved into a startup community platform, and went on to lead UX design in mortgage
             technology.
           </p>
           <p>I enjoy the problems with many moving parts: long applications, busy pipelines, rules that make sense to
@@ -3072,7 +3075,8 @@
         impact: [
           { t: "A clear path from start to submit", d: "Six named steps, autosave and a review page replace one long form, and document upload no longer blocks people from getting started." },
           { t: "Trust before sensitive questions", d: "People see the whole process and their progress before they’re asked for anything personal." },
-          { t: "An ending worth remembering", d: "Closing day is celebrated, and the next steps are right there, so a stressful process ends on a positive note." }
+          { t: "An ending worth remembering", d: "Closing day is celebrated, and the next steps are right there, so a stressful process ends on a positive note." },
+          { t: "Faster from design to build", d: "Screens came from the 60+ component design system I built, which cut design turnaround from 2 weeks to 4–5 days and gave engineering one consistent, WCAG 2.1 AA–aligned UI to build from." }
         ],
         process: `Research first — discovery before touching any UI:\n\n— Contextual inquiry interviews with recent homebuyers\n— Loan officer shadow sessions observing real daily workflows\n— Session recording and drop-off data analysis\n\nThree primary abandonment triggers emerged:\n1. Cognitive overload at the document upload stage\n2. Anxiety around data privacy — especially for first-generation homebuyers\n3. Loss of context when returning to an in-progress application after an interruption\n\nI mapped these triggers onto a journey map that plotted emotional state against task completion — identifying exactly where trust eroded. Every subsequent design decision was evaluated against that map.`,
         designs: `Borrower flow — key design decisions:\n— Persistent progress indicator across all six steps\n— Single-decision-per-screen rule for form pages (or tightly related clusters only)\n— Autosave on every field — no Save button, no lost work\n— Inline error guidance: specific, actionable, not generic\n\nDocument upload — rebuilt as a single screen:\n— Drag-and-drop with real-time validation\n— Inline guidance for common document requirements\n— No more navigating between separate upload flows\n\nAfter closing — a celebratory moment:\n— A Congratulations banner and a note from Sophia mark the finish line, so a long, stressful process ends on a positive note\n— Right below it: the loan summary, closing documents and what to expect next, including the first payment`,
@@ -3123,7 +3127,7 @@
         impact: [
           { t: "A faster, sharper handoff", d: "Engineering reviewed a working React prototype instead of static screens, and caught edge cases and technical constraints in the first review." },
           { t: "A 1003 you can finish on a phone", d: "Autosave, a missing-fields counter and Highlight Missing make a long compliance form manageable on a 390px screen." },
-          { t: "Accessible by default", d: "44×44px touch targets and status that never relies on color alone were built into every review, not added at the end." },
+          { t: "Accessible by default", d: "44×44px touch targets and status that never relies on color alone were built into every review, not added at the end, following the WCAG 2.1 AA guidance in our design system." },
           { t: "One system, two themes", d: "A single token set drives light and dark, so new screens stay consistent without extra design work." }
         ],
         process: `This project ran without live analytics, since the product was still in active development. Design decisions were grounded in:\n\n— A competitive audit of comparable mobile fintech apps\n— A heuristic evaluation of the existing web application\n— Close collaboration with engineering leads who knew real usage patterns from production\n\nLayout process:\n— 8pt spatial grid, designed at a 390px viewport first\n— Touch target checks (44×44px) built into every review\n— Surfaces separated by 1px borders instead of card shadows\n\nPrototyping workflow:\n— Figma Make for structural layout generation\n— Claude AI for live React builds with real state, responsive breakpoints and interaction logic\n— Engineering received a testable prototype, not a PDF of screens\n\nDesign review:\n— Reviewed the borrower app for usability, accessibility, clarity, trust and task completion on a small screen\n— Mocked every fix as a before-and-after pair, shown in the Designs section`,
@@ -3193,7 +3197,8 @@
         impact: [
           { t: "Loan officers work the loan, not their inbox", d: "Applications, documents and conditions live in one workspace instead of email threads and spreadsheets." },
           { t: "Everyone knows what’s left before closing", d: "The readiness board shows every requirement with its gate and owner, so it’s clear who acts next." },
-          { t: "One source of truth", d: "Each status, condition and action lives in one place, so there’s no second-guessing which number is current." }
+          { t: "One source of truth", d: "Each status, condition and action lives in one place, so there’s no second-guessing which number is current." },
+          { t: "Consistent across every product", d: "Built from the same 60+ component design system as the borrower app, so loan officer screens shipped faster (2 weeks down to 4–5 days of design) and stayed WCAG 2.1 AA–aligned." }
         ],
         process: `I started from how loan officers actually work, then checked every screen against that workflow.\n\n— Shadow sessions: watched loan officers move loans through their day, from new applications to closing\n— Layout exploration: tried two Loan Summary layouts, one with key figures in the header and one with a row of snapshot tiles\n— Design review: audited the Active Loan page for components that repeated the same facts, and mocked each fix as a before-and-after pair`,
         designs: `Loan officer workspace:\n— 3 swim lanes: New / In Review / Pending, with a detail panel for document status and borrower contact history\n— The full 1003 in clear sections, with Highlight Missing and checks as you type\n— Borrower and co-borrower together, with "Same address as borrower"\n\nLoan Readiness:\n— A gate progress rail with milestone labels and status chips\n— Domain accordions, collapsed by default, with requirements visible on expand\n— A Clear to Close banner with two primary actions\n— Every action item names its owner, so there’s no question about who does what`,
@@ -3214,7 +3219,6 @@
       { id: 'contributions', label: 'Contributions' },
       { id: 'problem', label: 'Problem' },
       { id: 'solution', label: 'Solution' },
-      { id: 'key-insight', label: 'Key Insight' },
       { id: 'process', label: 'Process' },
       { id: 'designs', label: 'Designs' },
       { id: 'impact', label: 'Outcome' },
@@ -3263,7 +3267,7 @@
       const cs = CASE_STUDIES[id];
       if (!cs) { navigate('/'); return; }
 
-      const REL_THUMB = { '1': 'assets/loan-app/dashboard.webp', '2': 'assets/snap/loan-dashboard.jpg', '3': 'assets/landing/hero.webp' };
+      const REL_THUMB = { '1': 'assets/loan-app/dashboard.webp', '2': 'assets/snap/loan-dashboard.jpg', '3': 'assets/landing/hero.webp', '4': 'assets/snap/active-loan.webp' };
       const related = cs.related.map(rid => {
         const r = CASE_STUDIES[rid];
         return `
@@ -3475,15 +3479,6 @@
               </div>`}
             </section>
 
-            <!-- 5. Key Insight -->
-            <section class="cs-section" id="cs-section-key-insight">
-              <span class="cs-section-label">05 — Key Insight</span>
-              <h2 class="cs-section-heading">The Pivotal Discovery</h2>
-              <div class="cs-insight-callout">
-                <p class="section-label" style="margin-bottom:16px;">Key Insight</p>
-                <blockquote>"${cs.insight}"</blockquote>
-              </div>
-            </section>
 
             <!-- 7. Process -->
             <section class="cs-section" id="cs-section-process">
@@ -3755,7 +3750,7 @@
     function initTocObserver() {
       if (tocObserver) tocObserver.disconnect();
 
-      const sectionIds = ['overview', 'contributions', 'problem', 'solution', 'key-insight', 'impact', 'process', 'designs', 'learning'];
+      const sectionIds = ['overview', 'contributions', 'problem', 'solution', 'process', 'designs', 'impact', 'learning'];
 
       tocObserver = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
